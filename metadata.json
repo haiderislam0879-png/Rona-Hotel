@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Rona Financial Back-Office",
+  "description": "Back-office financial management, double-entry accounting, Saudi VAT tracking, and Ministry of Tourism NTMP Financial API preparation system for Hotel Rona, Al Khobar, Saudi Arabia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
